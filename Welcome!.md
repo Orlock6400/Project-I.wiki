@@ -11,7 +11,7 @@ The game makes you play as pac-man a character who has to navigate a labrinth in
 
 
 Colabarators: (role and account missing)
-- Bernat Pazos
+- Bernat Pazos (Orlock6400)
 - Marc Vendrell Escusol (FriendlyShadow)
 (team picture)
 
