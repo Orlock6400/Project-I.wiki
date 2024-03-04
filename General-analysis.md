@@ -1,2 +1,1 @@
-Each level has the same layout, however they increase periodically in dificulty.
-This non-violent game was created an era when videogames where based arround violence in order to appeal to a female audiance that wasn't in the videogame market.
+General analysis
