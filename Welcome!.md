@@ -13,10 +13,12 @@ The game makes you play Pac-Man, a character who must navigate a labyrinth to ea
 
 ***
 
-Collaborators: (role and account missing)
+**Collaborators**: (role and account missing)
 - Bernat Pazos Ridao (Orlock6400)
 - Marc Vendrell Escusol (FriendlyShadow)
 (team picture)
+
+***
 
 **INDEX**:
 1. Welcome
