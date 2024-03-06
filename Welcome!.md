@@ -1,5 +1,5 @@
 Wlcome:
-Welcome to the pac-man remake wiki-page!!
+**Welcome to the pac-man remake wiki-page!!**
 
 ![title_black_background](https://github.com/Orlock6400/Project-I/assets/159776495/f9014f0d-61a1-4977-8ca0-d503b75c5d37)
 
