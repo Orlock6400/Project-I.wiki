@@ -26,6 +26,7 @@ The game makes you play Pac-Man, a character who must navigate a labyrinth to ea
 3. Design
 4. General analysis
 5. UI
+6. Art
  
 
 
