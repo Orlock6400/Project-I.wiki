@@ -4,13 +4,16 @@
 ***
 
 
+
 ## Mood Analysis:
 
 Pac-Man's original game art immediately reminds us of arcade aesthetics and a humoristic and whimsical mood. The game's characters are designed to be simple, especially Pac-Man himself and the ghosts (Blinky, Pinky, Inky, and Clyde). This works perfectly on a low-resolution pixelated screen while being able to recognize characters and feelings differentiating them with colors, exaggerated features, and overall a straightforward design. The vibrant solid colors are iconic and perform seamlessly with this cheerful atmosphere.
 
 Despite the simplicity of its visuals, Pac-Man's game art effectively conveys a sense of urgency and suspense, especially as players navigate through the maze-like levels while being pursued by the relentless ghosts. This combination of humor and tension creates a unique mood that has captivated players for decades.
 
+
 ***
+
 
 ## Concept Art:
 
@@ -18,7 +21,9 @@ The concept art for Pac-Man often showcases early designs of the game's characte
 
 The concept art also provides insight into the development of the game's maze layouts and power-up items such as the energizer pellets that allow Pac-Man to turn the tables on the ghosts. These early designs demonstrate the creativity and ingenuity of the game's developers in crafting a compelling gameplay experience within the constraints of early arcade technology.
 
+
 ***
+
 
 ## Level Art Analysis:
 
