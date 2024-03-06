@@ -1,4 +1,4 @@
-# Pac-Man's Art
+# **Pac-Man's Art**
 
 
 ***
