@@ -4,6 +4,7 @@
 ***
 
 
+![](https://i.pinimg.com/564x/e3/28/6f/e3286f7ab68e867893a87e1780022dd3.jpg)
 
 ## Mood Analysis:
 
@@ -11,7 +12,6 @@ Pac-Man's original game art immediately reminds us of arcade aesthetics and a hu
 
 Despite the simplicity of its visuals, Pac-Man's game art effectively conveys a sense of urgency and suspense, especially as players navigate through the maze-like levels while being pursued by the relentless ghosts. This combination of humor and tension creates a unique mood that has captivated players for decades.
 
-![](https://i.pinimg.com/564x/e3/28/6f/e3286f7ab68e867893a87e1780022dd3.jpg)
 
 ***
 
@@ -30,6 +30,8 @@ The concept art for Pac-Man often showcases early designs of the game's characte
 
 ## Level Art Analysis:
 
+![](https://i.pinimg.com/564x/7b/3a/79/7b3a7939308754dbdde6101757cb02fd.jpg)
+
 Each level in Pac-Man features a maze-like layout filled with pellets, power-ups, and, of course, ghosts. While the basic structure of the levels remains consistent throughout the game, subtle variations in maze design and enemy placement keep the gameplay fresh and engaging.
 
 The level art in Pac-Man is characterized by its simplicity and clarity, with each maze consisting of a grid of corridors and junctions. The bright colors and bold lines make it easy for players to navigate the maze while also adding to the game's visual appeal.
@@ -38,6 +40,5 @@ One notable aspect of the level art is the introduction of fruit bonuses, which 
 
 Overall, the level art in Pac-Man is effective in providing a challenging yet enjoyable gameplay experience, with each maze presenting new obstacles and opportunities for players to overcome. Combined with the game's iconic characters and lighthearted mood, the level art contributes to Pac-Man's status as a timeless classic in the world of video games.
 
-![](https://i.pinimg.com/564x/7b/3a/79/7b3a7939308754dbdde6101757cb02fd.jpg)
 
 ![](https://i.pinimg.com/564x/3d/54/67/3d5467d8fe7fe8c6d2c5a2b0d82d53d2.jpg)
