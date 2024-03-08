@@ -36,3 +36,5 @@ The level art in Pac-Man is characterized by its simplicity and clarity, with ea
 One notable aspect of the level art is the introduction of fruit bonuses, which appear periodically throughout the game. These colorful fruits not only serve as additional points for players but also add visual variety to the levels, breaking up the monotony of the maze layout.
 
 Overall, the level art in Pac-Man is effective in providing a challenging yet enjoyable gameplay experience, with each maze presenting new obstacles and opportunities for players to overcome. Combined with the game's iconic characters and lighthearted mood, the level art contributes to Pac-Man's status as a timeless classic in the world of video games.
+
+![](https://i.pinimg.com/564x/3d/54/67/3d5467d8fe7fe8c6d2c5a2b0d82d53d2.jpg)
