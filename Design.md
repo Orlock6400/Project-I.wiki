@@ -12,7 +12,7 @@ A level ends when eating every dot and the game ends when Pac-Man is touched by 
 Elements of the game:
 
 * Power-Ups: allow Pac-Man to eat the ghost for a short period of time. 
-* Dots: grant points when eating them. If the player eats them all, the level ends. 
+* Pellets: grant points when eating them. If the player eats them all, the level ends. 
 * Fruits: grant more points to the player when eating them.
 
 ***
