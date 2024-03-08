@@ -17,9 +17,11 @@ Despite the simplicity of its visuals, Pac-Man's game art effectively conveys a 
 
 ## Concept Art:
 
-The concept art for Pac-Man often showcases early designs of the game's characters and environments. In these sketches and illustrations, we can see the evolution of Pac-Man from initial concepts to the final design. The character of Pac-Man himself went through several iterations before settling on the iconic yellow circle with a mouth, while the ghosts were designed to be distinct from one another yet equally menacing.
+The concept art for Pac-Man often showcases early designs of the game's characters and environments. In these sketches and illustrations, we can see the original concept idea for the final game that would be released. The character of Pac-Man himself went through several iterations before settling on the iconic yellow circle with a mouth, while the ghosts were designed to be distinct from one another yet equally menacing and cute.
 
-The concept art also provides insight into the development of the game's maze layouts and power-up items such as the energizer pellets that allow Pac-Man to turn the tables on the ghosts. These early designs demonstrate the creativity and ingenuity of the game's developers in crafting a compelling gameplay experience within the constraints of early arcade technology.
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.demilked.com%2Fpac-man-original-drawings-toru-iwatani%2F&psig=AOvVaw1KaPu8rnYY5bXGHY_fvJcN&ust=1709986639029000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCJC376bS5IQDFQAAAAAdAAAAABAE)
+
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.ign.com%2Farticles%2Finterview-pac-man-creator-toru-iwatani-on-the-40th-anniversary-of-the-first-video-game-blockbuster&psig=AOvVaw1KaPu8rnYY5bXGHY_fvJcN&ust=1709986639029000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCJC376bS5IQDFQAAAAAdAAAAABAQ)
 
 
 ***
