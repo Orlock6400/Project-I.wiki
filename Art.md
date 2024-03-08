@@ -22,7 +22,7 @@ The concept art for Pac-Man often showcases early designs of the game's characte
 
 ![](https://elcomercio.pe/resizer/id8X5zNNeEFNA1ICZvdWrEQJ1og=/1200x1200/smart/filters:format(jpeg):quality(75)/arc-anglerfish-arc2-prod-elcomercio.s3.amazonaws.com/public/YOYX4KR2LFEOZDGNBILRPUKXGA.png)
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.fotogramas.es%2Fnoticias-cine%2Fg9649010%2Fel-creador-de-pac-man-muestra-los-disenos-originales-del-videojuego%2F&psig=AOvVaw0-TnWGUTC78Koqyx0OpUgY&ust=1709986808216000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCPiWsPfS5IQDFQAAAAAdAAAAABAQ)
+![](https://i.pinimg.com/564x/fe/3f/df/fe3fdfc656ddec4092738b6c19412602.jpg)
 
 
 ***
