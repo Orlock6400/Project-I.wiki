@@ -20,7 +20,6 @@ Despite the simplicity of its visuals, Pac-Man's game art effectively conveys a 
 The concept art for Pac-Man often showcases early designs of the game's characters and environments. In these sketches and illustrations, we can see the original concept idea for the final game that would be released. The character of Pac-Man himself went through several iterations before settling on the iconic yellow circle with a mouth, while the ghosts were designed to be distinct from one another yet equally menacing and cute.
 
 
-![](https://elcomercio.pe/resizer/id8X5zNNeEFNA1ICZvdWrEQJ1og=/1200x1200/smart/filters:format(jpeg):quality(75)/arc-anglerfish-arc2-prod-elcomercio.s3.amazonaws.com/public/YOYX4KR2LFEOZDGNBILRPUKXGA.png)
 
 ![](https://i.pinimg.com/564x/fe/3f/df/fe3fdfc656ddec4092738b6c19412602.jpg)
 
