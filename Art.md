@@ -11,6 +11,7 @@ Pac-Man's original game art immediately reminds us of arcade aesthetics and a hu
 
 Despite the simplicity of its visuals, Pac-Man's game art effectively conveys a sense of urgency and suspense, especially as players navigate through the maze-like levels while being pursued by the relentless ghosts. This combination of humor and tension creates a unique mood that has captivated players for decades.
 
+![](https://i.pinimg.com/564x/e3/28/6f/e3286f7ab68e867893a87e1780022dd3.jpg)
 
 ***
 
