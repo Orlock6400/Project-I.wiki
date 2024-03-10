@@ -43,6 +43,10 @@ Overall, the level art in Pac-Man is effective in providing a challenging yet en
 
 ![](https://i.pinimg.com/564x/7b/3a/79/7b3a7939308754dbdde6101757cb02fd.jpg)
 
+
+***
+
+
 Sprite Sheet:
 
-![](https://drive.google.com/file/d/1VbKRaLb0wEmHwWZusBm9D4JKEZ6nfOzt/view?usp=drive_link)
+![](https://drive.google.com/file/d/1VbKRaLb0wEmHwWZusBm9D4JKEZ6nfOzt/view)
