@@ -1,5 +1,7 @@
 Audio:
+
 Music:
+
 Pac-man doesn't actually play songs during gamplay, only ginlges that play respectively at the start of the first level and at the intermissions at the end of rounds 2, 5 and 9.
 FX:
 |File use| file|
