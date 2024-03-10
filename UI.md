@@ -10,3 +10,7 @@
 * Fruits Counter: shown at the bottom right corner of the screen, the "Fruit Counter" displays all the fruits collected by the player.
 
 ![Screenshot 2024-03-10 193025](https://github.com/Orlock6400/Project-I/assets/159776495/cdda6a26-16e6-4668-a744-302b5f05a210)
+
+Maps PNG:
+
+![image](https://github.com/Orlock6400/Project-I/assets/159776247/aef5f64f-468e-448a-b451-fd9bcf5d10b8)
