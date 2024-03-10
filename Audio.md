@@ -24,5 +24,3 @@ Pac-man doesn't actually play songs during gamplay, only ginlges that play respe
 |death 2|[death_2.webm](https://github.com/Orlock6400/Project-I/assets/159776495/a608c575-82ed-4a43-8b0b-dd6bbef13515)|
 |extended|[extended.webm](https://github.com/Orlock6400/Project-I/assets/159776495/f36bb21d-e92d-4bc8-9429-cf45f0c2ba83)|
 
-
-(missing: death 2, extended, munch1 & 2, siren 2-5)
