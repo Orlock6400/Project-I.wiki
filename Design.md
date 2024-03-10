@@ -19,5 +19,6 @@ Elements of the game:
 
 Characters:
 
-* Pac-Man: main character controlled by the player that aims to eat everything on the map.
-* Ghosts: Blinky (red), Pinky (pink), Inky (cyan), and Clyde (orange); chase the main character in order to kill it following different patterns. Blincky directly follows Pac-Man trying to get the path with less distance from him without being able to turn back unless it changes mode, Pinky and Inky try to get in front of Pac-Man and Clyde runs from Pac-Man. Every once in a while, ghosts go back to their corner of the map and start looping for a while.
+* Pac-Man: main character controlled by the player that aims to eat every point and booster on the map while scaping from the ghosts.
+* Ghosts: 
+**Blinky (red), Pinky (pink), Inky (cyan), and Clyde (orange); chase the main character in order to kill it following different patterns. Blincky directly follows Pac-Man trying to get the path with less distance from him without being able to turn back unless it changes mode, Pinky and Inky try to get in front of Pac-Man and Clyde runs from Pac-Man. Every once in a while, ghosts go back to their corner of the map and start looping for a while.
