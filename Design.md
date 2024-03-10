@@ -1,4 +1,4 @@
-### Design
+# Design
 Each level has the same layout, however, they increase periodically in difficulty (increasing the speed of the ghosts for example).
 This non-violent game created an era when video games were based around violence to appeal to a female audience that wasn't in the video game market.
 It doesn't really have a narrative background other than Pac-Man having to eat every dot on every level while the relentless ghosts chase him.
@@ -32,7 +32,7 @@ Ghosts follow a strict set of rules that are used for their decision making proc
 * Ghosts will never change to the opposite direction they are currently facing unless they change from chase to scatter mode or vice versa.
 * The ghots are slower on the tunnels at the sides of the stage.
 * When in scatter mode the ghosts will have as target a tile outside oif the playable stage and will never reach it.
-# Ghosts modes:
+### Ghosts modes:
 * Chase mode: Ghosts follow thier designated behaviour explained in the characters section.
 * Scatter mode: every 20 seconds the ghosts will change from chase mode to scatter mode for some seconds following a cycle described by:
 1. Scatter for 7 seconds, then Chase for 20 seconds.
