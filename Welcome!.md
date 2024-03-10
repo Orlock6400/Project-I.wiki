@@ -1,4 +1,4 @@
-**Welcome to the Pac-Man remake wiki page!!**
+# **Welcome to the Pac-Man remake wiki page!!**
 
 ![title_black_background](https://github.com/Orlock6400/Project-I/assets/159776495/f9014f0d-61a1-4977-8ca0-d503b75c5d37)
 
@@ -13,14 +13,14 @@ The game makes you play Pac-Man, a character who must navigate a labyrinth to ea
 
 ***
 
-**Collaborators**: (role and account missing)
+## **Collaborators**: (role and account missing)
 - Bernat Pazos Ridao (Orlock6400)
 - Marc Vendrell Escusol (FriendlyShadow)
 (team picture)
 
 ***
 
-**INDEX**:
+## **INDEX**:
 1. Welcome
 2. Audio
 3. Design
